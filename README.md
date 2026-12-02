@@ -23,4 +23,4 @@ Build and run with CMake and the scene will render.
 
 ## About
 
-Individual assignment for COSC363 Computer Graphics, University of Canterbury, 2025. See [Report.pdf](Report.pdf) for the original report.
+Individual university project in computer graphics, 2025. See [Report.pdf](Report.pdf) for the original report.
